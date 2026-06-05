@@ -1,0 +1,23 @@
+{
+    "id": "hackathon-verify",
+    "description": "Verify a Hackathon Pass (given_name, family_name, 18+)",
+    "dcql_query": {
+        "credentials": [
+            {
+                "id": "hackathon-cred",
+                "format": "dc+sd-jwt",
+                "meta": {
+                    "vct_values": [
+                        "https://example.com/credentials/type/1.0"
+                    ]
+                },
+                "claims": [
+                    { "path": ["given_name"] },
+                    { "path": ["family_name"] },
+                    { "path": ["age_equal_or_over", "18"] }
+                ]
+            }
+        ]
+    },
+    "lifeTime": 300
+}

@@ -1,0 +1,33 @@
+{
+    "id": "door-age",
+    "description": "Door check: portrait + 18+ only",
+    "dcql_query": {
+        "credentials": [
+            {
+                "id": "id-card",
+                "format": "dc+sd-jwt",
+                "meta": {
+                    "vct_values": [
+                        "https://example.com/credentials/type/1.0"
+                    ]
+                },
+                "claims": [
+                    {
+                        "path": [
+                            "picture"
+                        ]
+                    },
+                    {
+                        "path": [
+                            "age_equal_or_over"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "lifeTime": 120,
+    "verifierAttestation": [
+        "eyJ0eXAiOiJyYy13cnArand0IiwieDVjIjpbIk1JSUNMekNDQWRTZ0F3SUJBZ0lVSHlSakU0NjZZQTd0Yzg4OGswM091MlFvZEY0d0NnWUlLb1pJemowRUF3SXdLREVMTUFrR0ExVUVCaE1DUkVVeEdUQVhCZ05WQkFNTUVFZGxjbTFoYmlCU1pXZHBjM1J5WVhJd0hoY05Nall3TVRFMk1URXhOVFUwV2hjTk1qZ3dNVEUyTVRFeE5UVTBXakFvTVFzd0NRWURWUVFHRXdKRVJURVpNQmNHQTFVRUF3d1FSMlZ5YldGdUlGSmxaMmx6ZEhKaGNqQlpNQk1HQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJNZWZZMlg0aXhmUmtXRXZwOWdyRjJpMjF6NlBLWnNyOHp6QmFKLytHbm90Q2VIMmNKNkd0TGh4WGhIZkpqckVUc01OSUdoVmFKb0hvSGNaVEJISnJmeWpnZHN3Z2Rnd0hRWURWUjBPQkJZRUZLbkNvOW92YmF4VTdzNjVUdWdzeVN3QWc0QXpNQjhHQTFVZEl3UVlNQmFBRktuQ285b3ZiYXhVN3M2NVR1Z3N5U3dBZzRBek1CSUdBMVVkRXdFQi93UUlNQVlCQWY4Q0FRQXdEZ1lEVlIwUEFRSC9CQVFEQWdFR01Db0dBMVVkRWdRak1DR0dIMmgwZEhCek9pOHZjMkZ1WkdKdmVDNWxkV1JwTFhkaGJHeGxkQzV2Y21jd1JnWURWUjBmQkQ4d1BUQTdvRG1nTjRZMWFIUjBjSE02THk5ellXNWtZbTk0TG1WMVpHa3RkMkZzYkdWMExtOXlaeTl6ZEdGMGRYTXRiV0Z1WVdkbGJXVnVkQzlqY213d0NnWUlLb1pJemowRUF3SURTUUF3UmdJaEFJWTdFUnBSckRSbDBscjVINXV4ako4M0pSNHF1YTJzZlBLeFgrcGw0UXcrQWlFQTJxTDZMWFZPUkEycjJWWmpTRWtuZmNpd0lHN2xhQTEya2pueUdBRDNWL0E9Il0sImFsZyI6IkVTMjU2In0.eyJuYW1lIjoiSGFja2F0aG9uIC0gQXV0aGJvdW5kIiwic3ViX2xuIjoiSGFja2F0aG9uIC0gQXV0aGJvdW5kIiwic3ViIjoiRU9SREUtQVVUSCIsImNvdW50cnkiOiJERSIsInJlZ2lzdHJ5X3VyaSI6Imh0dHBzOi8vc2FuZGJveC5ldWRpLXdhbGxldC5vcmciLCJzcnZfZGVzY3JpcHRpb24iOltbeyJsYW5nIjoiZW4iLCJjb250ZW50IjoiV2ViIFJlbHlpbmcgUGFydHkifV1dLCJlbnRpdGxlbWVudHMiOlsiaHR0cHM6Ly91cmkuZXRzaS5vcmcvMTk0NzUvRW50aXRsZW1lbnQvU2VydmljZV9Qcm92aWRlciJdLCJwcml2YWN5X3BvbGljeSI6Imh0dHBzOi8vZXhhbXBsZS5jb20vcHJpdmFjeS1wb2xpY3kiLCJpbmZvX3VyaSI6Imh0dHBzOi8vc2FuZGJveC5ldWRpLXdhbGxldC5vcmciLCJzdXBwb3J0X3VyaSI6Imh0dHBzOi8vZXhhbXBsZS5jb20vY29udGFjdCIsInN1cGVydmlzb3J5X2F1dGhvcml0eSI6eyJlbWFpbCI6InBvc3RzdGVsbGVAYmZkaS5idW5kLmRlIiwicGhvbmUiOiIrNDkgKDApMjI4LTk5Nzc5OS0wIiwidXJpIjoiaHR0cHM6Ly93d3cuYmZkaS5idW5kLmRlL0VOL0hvbWUvaG9tZV9ub2RlLmh0bWwifSwiaWF0IjoxNzgwNTY0NTU0LCJzdGF0dXMiOnsic3RhdHVzX2xpc3QiOnsiaWR4Ijo4NDY1LCJ1cmkiOiJodHRwczovL3NhbmRib3guZXVkaS13YWxsZXQub3JnL3N0YXR1cy1tYW5hZ2VtZW50L3N0YXR1cy1saXN0In19LCJwdXJwb3NlIjpbeyJsYW5nIjoiZW4tVVMiLCJjb250ZW50IjoiVmVyaWZ5IHRoZSB2aXNpdG9yIGlzIG92ZXIgMTggYW5kIG1hdGNoZXMgdGhlIHByZXNlbnRlZCBwb3J0cmFpdCBhdCB2ZW51ZSBlbnRyeS4ifV0sImNyZWRlbnRpYWxzIjpbeyJmb3JtYXQiOiJkYytzZC1qd3QiLCJtZXRhIjp7InZjdF92YWx1ZXMiOlsiaHR0cHM6Ly9leGFtcGxlLmNvbS9jcmVkZW50aWFscy90eXBlLzEuMCJdfSwiY2xhaW0iOlt7InBhdGgiOlsicGljdHVyZSJdfV19LHsiZm9ybWF0IjoiZGMrc2Qtand0IiwibWV0YSI6eyJ2Y3RfdmFsdWVzIjpbImh0dHBzOi8vZXhhbXBsZS5jb20vY3JlZGVudGlhbHMvdHlwZS8xLjAiXX0sImNsYWltIjpbeyJwYXRoIjpbImFnZV9lcXVhbF9vcl9vdmVyIl19XX1dfQ._Y--zAVVuqVh1RbEEx151_Zkm-TGJaLvG_vIu_BdIXlL-Ymy6rKFAevf_BjoHaX7Bf8A9QOudYVieFGthifUoQ"
+    ]
+}
