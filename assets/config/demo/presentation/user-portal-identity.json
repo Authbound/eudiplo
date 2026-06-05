@@ -1,0 +1,27 @@
+{
+  "id": "user-portal-identity",
+  "description": "User portal identity verification using German EUDI PID",
+  "dcql_query": {
+    "credentials": [
+      {
+        "id": "pid-sd-jwt",
+        "format": "dc+sd-jwt",
+        "meta": {
+          "vct_values": ["urn:eudi:pid:de:1"]
+        },
+        "claims": [
+          {
+            "path": ["given_name"]
+          },
+          {
+            "path": ["family_name"]
+          },
+          {
+            "path": ["birthdate"]
+          }
+        ]
+      }
+    ]
+  },
+  "lifeTime": 300
+}
