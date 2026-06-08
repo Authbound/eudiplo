@@ -4,7 +4,7 @@
     "usageType": "access",
     "key": {
         "kty": "EC",
-        "d": "b1Nk_prAR2udPFChAJ8pbTwUBt9Zq1tzaj0Ne-dfrp8",
+        "d": "${EUDIPLO_HAIP_ACCESS_PRIVATE_JWK_D}",
         "crv": "P-256",
         "kid": "uuWo4gA4g2sQaUZ2qEKZBWALQgV6b8ELdlmrGs_K6AQ",
         "x": "ivEpyhAg_v46FidKof51sMyA6DfV_c3h7QUhNWMPVvc",

@@ -4,7 +4,7 @@
     "usageType": "trustList",
     "key": {
         "crv": "P-256",
-        "d": "_iZzAnnFH_HsBzDG_hk8qpTQmh_sCwhPpvebVNjhe2A",
+        "d": "${EUDIPLO_TRUST_LIST_PRIVATE_JWK_D}",
         "kty": "EC",
         "x": "MhpvX9dEM8NsXM-c6474d2uHrPRWrVD4WZGtVvxfQhk",
         "y": "q_uS4tQZSKu22_YgTlEFjuNdz-e-uNHzW1-x_VLicco",

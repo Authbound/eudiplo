@@ -4,7 +4,7 @@
     "usageType": "statusList",
     "key": {
         "crv": "P-256",
-        "d": "oXPLTk02Mq9n8GfOTQ8hdoe3ENkNoN_Y2ymLnUmnbV0",
+        "d": "${EUDIPLO_HAIP_STATUS_LIST_PRIVATE_JWK_D}",
         "kty": "EC",
         "x": "HHkkbUgKSkkqXmL8utl-TLWIg8CYQS4WPJ8j_nO44Yw",
         "y": "1NJY0LT3mEuucLQCZJWNrA7fVW8ypR4Zf5cuu85NjSw",
